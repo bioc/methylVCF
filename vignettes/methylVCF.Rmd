@@ -17,8 +17,19 @@ matrix. This guide takes you from a bundled example file to both results.
 methylVCF supports [Illumina DRAGEN 5-Base][dragen], Illumina's software
 for calling variants and methylation from 5-Base data, and
 [Rastair][rastair], a command-line caller for short-read methylation data.
-If you are setting up the package for the first time, follow the
-[installation instructions][install].
+
+# Installation
+
+Use `BiocManager` to install methylVCF from Bioconductor. Setting
+`dependencies = TRUE` also installs the optional packages used in the
+regional case study.
+
+```{r installation, eval=FALSE}
+if (!requireNamespace("BiocManager", quietly = TRUE)) {
+    install.packages("BiocManager")
+}
+BiocManager::install("methylVCF", dependencies = TRUE)
+```
 
 # Inspect a methylation file
 
@@ -104,4 +115,3 @@ utils::sessionInfo()
 [dragen]: https://www.illumina.com/science/genomics-research/articles/from-sample-to-insight-streamlining-analysis-illumina-5-base-solution.html
 [rastair]: https://www.rastair.com/
 [variantannotation]: https://bioconductor.org/packages/VariantAnnotation
-[install]: https://github.com/xec-cm/methylVCF#installation

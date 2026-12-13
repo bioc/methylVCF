@@ -1,3 +1,8 @@
+# methylVCF 0.99.2
+
+- Restored installation instructions in the Getting started with methylVCF
+  vignette.
+
 # methylVCF 0.99.1
 
 - Renamed `inspectMethylVcf()`, `readMethylVcf()` and `asMethylExperiment()`
